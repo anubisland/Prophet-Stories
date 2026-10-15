@@ -1,0 +1,1232 @@
+{
+ "adam_1_1": {
+  "chars": 226,
+  "page": "adam",
+  "sha1": "52fc9a88071c2e3547b53be287121d1fd471b4d4"
+ },
+ "adam_1_2": {
+  "chars": 115,
+  "page": "adam",
+  "sha1": "1d642a283f2abb906babf5f006c4c05205b4abf1"
+ },
+ "adam_2_1": {
+  "chars": 234,
+  "page": "adam",
+  "sha1": "db2369496050fdac8645868169cfdfceefd8de27"
+ },
+ "adam_2_2": {
+  "chars": 127,
+  "page": "adam",
+  "sha1": "0789287291a00200542b7452dba9d5974ae715eb"
+ },
+ "adam_3_1": {
+  "chars": 279,
+  "page": "adam",
+  "sha1": "b163b07cf2ab3ba23f5a3e77dd9bc6ca87f713fb"
+ },
+ "adam_3_2": {
+  "chars": 114,
+  "page": "adam",
+  "sha1": "22400160bb915572610302123901afb6b6b4b957"
+ },
+ "adam_4_1": {
+  "chars": 223,
+  "page": "adam",
+  "sha1": "05bd7117b945b7a9dddc054e5f5ade9f162ca4c7"
+ },
+ "adam_4_2": {
+  "chars": 109,
+  "page": "adam",
+  "sha1": "97c5c5e4c90e0dfe06f22118627f6780660d296b"
+ },
+ "adam_5_1": {
+  "chars": 242,
+  "page": "adam",
+  "sha1": "24b82b421c05ad0460fafb1383b7d2fbc707a77c"
+ },
+ "adam_5_2": {
+  "chars": 155,
+  "page": "adam",
+  "sha1": "e8163dbad2b839cbbcfcbb761c578d7bd4da14a6"
+ },
+ "adam_6_1": {
+  "chars": 241,
+  "page": "adam",
+  "sha1": "f44e1e982e756efd41960cef0b03a46f10b42724"
+ },
+ "adam_6_2": {
+  "chars": 120,
+  "page": "adam",
+  "sha1": "5a8c67fdae78b3efb0fd2fe493e3e7690cfd5a43"
+ },
+ "adam_7_1": {
+  "chars": 266,
+  "page": "adam",
+  "sha1": "6d69539f94d1d6923af288cae5aac6884ab66e37"
+ },
+ "adam_7_2": {
+  "chars": 136,
+  "page": "adam",
+  "sha1": "b10f07ac3b0918c1ee582262826303e64e5b5b4d"
+ },
+ "adam_8_1": {
+  "chars": 248,
+  "page": "adam",
+  "sha1": "adf31ce64b5de4e23df62d2b8a9ff8e8c7074f7e"
+ },
+ "adam_8_2": {
+  "chars": 144,
+  "page": "adam",
+  "sha1": "54739c46c10a53d1765837f3b50a5a4ecf359a6b"
+ },
+ "ayyub_1_1": {
+  "chars": 402,
+  "page": "ayyub",
+  "sha1": "c3c27a33824c19e02b550e33695175ae27e44d0a"
+ },
+ "ayyub_1_2": {
+  "chars": 167,
+  "page": "ayyub",
+  "sha1": "5e4c320d93d95a60a2137107259fa6f49ebb2d43"
+ },
+ "ayyub_2_1": {
+  "chars": 489,
+  "page": "ayyub",
+  "sha1": "0fd35c1b868b37e13877ec5e91d754b72e24e1e5"
+ },
+ "ayyub_2_2": {
+  "chars": 173,
+  "page": "ayyub",
+  "sha1": "af49fbf93c11c62de71a9ce5037b66f748490d0b"
+ },
+ "ayyub_3_1": {
+  "chars": 438,
+  "page": "ayyub",
+  "sha1": "4cc90bfd653a00d07f6ffc62c89982bfda5f95f0"
+ },
+ "ayyub_3_2": {
+  "chars": 160,
+  "page": "ayyub",
+  "sha1": "a59e2c08c7055eda742aa476ff59b61df9c8fb8f"
+ },
+ "ayyub_4_1": {
+  "chars": 401,
+  "page": "ayyub",
+  "sha1": "5b1f102d6cc8d19ce3d03a8c31c7ffd3be571654"
+ },
+ "ayyub_4_2": {
+  "chars": 169,
+  "page": "ayyub",
+  "sha1": "eae33e6807b291cc02849c0449f6ca4af382181d"
+ },
+ "ayyub_5_1": {
+  "chars": 400,
+  "page": "ayyub",
+  "sha1": "bb3f1a504c1bc3952a0fdcff419a8b33e9e8b911"
+ },
+ "ayyub_5_2": {
+  "chars": 176,
+  "page": "ayyub",
+  "sha1": "f27ae8cfd644dc7f7cd7fc831d914b69b04582ad"
+ },
+ "ayyub_6_1": {
+  "chars": 453,
+  "page": "ayyub",
+  "sha1": "3cf1bf20459b9d4fd40832ec2d8dfc1b2db6101a"
+ },
+ "ayyub_6_2": {
+  "chars": 201,
+  "page": "ayyub",
+  "sha1": "446d99058bbc4c265c7d8d596a48c525b2b09c60"
+ },
+ "dhul_kifl_1_1": {
+  "chars": 276,
+  "page": "dhul-kifl",
+  "sha1": "cd359cce5ee9a6562419a8082ec129fcc4a1cee4"
+ },
+ "dhul_kifl_1_2": {
+  "chars": 152,
+  "page": "dhul-kifl",
+  "sha1": "e134889fbdacbd6098cf4d67b5038c2888a84546"
+ },
+ "dhul_kifl_2_1": {
+  "chars": 220,
+  "page": "dhul-kifl",
+  "sha1": "766afa1d2d2c06c900f802e5852332caa8ee2b06"
+ },
+ "dhul_kifl_2_2": {
+  "chars": 99,
+  "page": "dhul-kifl",
+  "sha1": "8b9f4e59568a0d74f252ab5a46c9a2d7ee622126"
+ },
+ "dhul_kifl_3_1": {
+  "chars": 330,
+  "page": "dhul-kifl",
+  "sha1": "466b63bd61aab3672cace036d89acfbcfcb4d4ec"
+ },
+ "dhul_kifl_3_2": {
+  "chars": 136,
+  "page": "dhul-kifl",
+  "sha1": "f90ea8cb66d59acd6db7ef83bd69cb787d4c4ee0"
+ },
+ "hud_1_1": {
+  "chars": 272,
+  "page": "hud",
+  "sha1": "838e0747f2c332cc6f70a49b0811c37fb613608c"
+ },
+ "hud_1_2": {
+  "chars": 136,
+  "page": "hud",
+  "sha1": "9cb78ce5a75cd20993473451bddc7efa01d5c4c7"
+ },
+ "hud_2_1": {
+  "chars": 271,
+  "page": "hud",
+  "sha1": "60d7ea58faf4e37fdc3dc9135ce1bb99fcbf6b49"
+ },
+ "hud_2_2": {
+  "chars": 127,
+  "page": "hud",
+  "sha1": "cd39c26d654f979042d290958c8789431f043b0d"
+ },
+ "hud_3_1": {
+  "chars": 233,
+  "page": "hud",
+  "sha1": "149864b447e749f47f61b7fa1466edc0d8b4b890"
+ },
+ "hud_3_2": {
+  "chars": 140,
+  "page": "hud",
+  "sha1": "28a5b7ce72fc42a03d6e3f5aa58e1fc57bbad622"
+ },
+ "hud_4_1": {
+  "chars": 199,
+  "page": "hud",
+  "sha1": "c66de5890c8270c0f10ffcdbdbc80a94dd2e9703"
+ },
+ "hud_4_2": {
+  "chars": 150,
+  "page": "hud",
+  "sha1": "50a4da75f7af92a1016419eac9d6849402c7d4fe"
+ },
+ "hud_5_1": {
+  "chars": 210,
+  "page": "hud",
+  "sha1": "9e29ce89a5753979ab66746cc4be4143abe4b0fc"
+ },
+ "hud_5_2": {
+  "chars": 113,
+  "page": "hud",
+  "sha1": "c2e1feeec4a8a0175bf388ff725a57822667bc36"
+ },
+ "hud_6_1": {
+  "chars": 201,
+  "page": "hud",
+  "sha1": "b269e3adffd840639d9b7f0e2cce0dfe4852deb0"
+ },
+ "hud_6_2": {
+  "chars": 91,
+  "page": "hud",
+  "sha1": "607d316d53e354ef87bd00deccb0d86fb6c467f3"
+ },
+ "hud_6_3": {
+  "chars": 125,
+  "page": "hud",
+  "sha1": "3661a6552b20e4750e72b8f3412924bd19480856"
+ },
+ "ibrahim_1_1": {
+  "chars": 317,
+  "page": "ibrahim",
+  "sha1": "e81870393b19522f8343e6e99d1ff104ece672a9"
+ },
+ "ibrahim_1_2": {
+  "chars": 125,
+  "page": "ibrahim",
+  "sha1": "a27a78fb1d9daf74b6c8ad1b12bfdae1624f0f3f"
+ },
+ "ibrahim_2_1": {
+  "chars": 209,
+  "page": "ibrahim",
+  "sha1": "7bf07053d896aa4759ceef0aea5a54f4f557729d"
+ },
+ "ibrahim_2_2": {
+  "chars": 105,
+  "page": "ibrahim",
+  "sha1": "b7b161cc26f60d5ee799dce52935d6fb97d3e7ff"
+ },
+ "ibrahim_3_1": {
+  "chars": 260,
+  "page": "ibrahim",
+  "sha1": "1a70f451a75412a64a638cd5eab5055f35871d78"
+ },
+ "ibrahim_3_2": {
+  "chars": 115,
+  "page": "ibrahim",
+  "sha1": "09dba243564ddc12d31d13b8542da895151826e9"
+ },
+ "ibrahim_4_1": {
+  "chars": 372,
+  "page": "ibrahim",
+  "sha1": "ea0ad8992863a95399afc12037ccc6e36ab9e30c"
+ },
+ "ibrahim_4_2": {
+  "chars": 120,
+  "page": "ibrahim",
+  "sha1": "7e1ed83c7d2859612434866c4e02f7e6312b25d7"
+ },
+ "ibrahim_5_1": {
+  "chars": 287,
+  "page": "ibrahim",
+  "sha1": "b32ca25df925bd82192d8de2f0cfedadfa9d7182"
+ },
+ "ibrahim_5_2": {
+  "chars": 129,
+  "page": "ibrahim",
+  "sha1": "9a9da92d03a517966ddb64a34884d548bb38a6e0"
+ },
+ "ibrahim_6_1": {
+  "chars": 235,
+  "page": "ibrahim",
+  "sha1": "074a26745828c471b0d518dbb2444d2ae63f5715"
+ },
+ "ibrahim_6_2": {
+  "chars": 126,
+  "page": "ibrahim",
+  "sha1": "4d105fc603851042a6586d25326cd3a6de47e1a8"
+ },
+ "ibrahim_7_1": {
+  "chars": 198,
+  "page": "ibrahim",
+  "sha1": "ac510931430c77e667b64b743b4643eae19a5cf0"
+ },
+ "ibrahim_7_2": {
+  "chars": 96,
+  "page": "ibrahim",
+  "sha1": "d94831768e354a2189261b0d5d2669e3bf903a4e"
+ },
+ "ibrahim_7_3": {
+  "chars": 132,
+  "page": "ibrahim",
+  "sha1": "6e0d3e265ac5d178855742e36f58cb339a587119"
+ },
+ "ibrahim_8_1": {
+  "chars": 267,
+  "page": "ibrahim",
+  "sha1": "86a94de0fee19cd6df2856cb9dcf9e3b539fd395"
+ },
+ "ibrahim_8_2": {
+  "chars": 101,
+  "page": "ibrahim",
+  "sha1": "9ad45967e2556108dfd3f41f9633eda07c59d68d"
+ },
+ "ishaq_yaqub_1_1": {
+  "chars": 377,
+  "page": "ishaq-yaqub",
+  "sha1": "cdfdd124808199f75adaade175749cd7c3ee2846"
+ },
+ "ishaq_yaqub_1_2": {
+  "chars": 166,
+  "page": "ishaq-yaqub",
+  "sha1": "eb37fbf0d17dd9d16851c3e343997ccd58509220"
+ },
+ "ishaq_yaqub_2_1": {
+  "chars": 335,
+  "page": "ishaq-yaqub",
+  "sha1": "1a1e38a70d490bcba6ffbb04d3f849f7a6e97449"
+ },
+ "ishaq_yaqub_2_2": {
+  "chars": 169,
+  "page": "ishaq-yaqub",
+  "sha1": "4e081eb94ec67e03f5b5dce3840dfae308827f5a"
+ },
+ "ishaq_yaqub_3_1": {
+  "chars": 326,
+  "page": "ishaq-yaqub",
+  "sha1": "579b324221f3e04ba18d94bd92ddd1cf705d0008"
+ },
+ "ishaq_yaqub_3_2": {
+  "chars": 166,
+  "page": "ishaq-yaqub",
+  "sha1": "8a570c0f6bbe9071643314ddb931e6b246fd90d6"
+ },
+ "ishaq_yaqub_4_1": {
+  "chars": 335,
+  "page": "ishaq-yaqub",
+  "sha1": "d548b49944a03adbc9e8ba52c83aad299e7580fc"
+ },
+ "ishaq_yaqub_4_2": {
+  "chars": 178,
+  "page": "ishaq-yaqub",
+  "sha1": "612bf76f226b75ffb82f184d177dcc378310c614"
+ },
+ "ishaq_yaqub_5_1": {
+  "chars": 246,
+  "page": "ishaq-yaqub",
+  "sha1": "88a1d4e6342d75fb96112559e6b8d2b8ce86865e"
+ },
+ "ishaq_yaqub_5_2": {
+  "chars": 90,
+  "page": "ishaq-yaqub",
+  "sha1": "750fc25a49d4a7201578e844fe6f3432ac626bdf"
+ },
+ "ishaq_yaqub_5_3": {
+  "chars": 49,
+  "page": "ishaq-yaqub",
+  "sha1": "7dc5e45f1fae7f973c38d79a4658b019a4a0c22a"
+ },
+ "ishaq_yaqub_5_4": {
+  "chars": 134,
+  "page": "ishaq-yaqub",
+  "sha1": "f7c253d46c01ae8ef5146a540ce635d9d93da9a1"
+ },
+ "ishaq_yaqub_5_5": {
+  "chars": 178,
+  "page": "ishaq-yaqub",
+  "sha1": "0c3b2d1f74359c4a67e51f2cd66c709c6aada223"
+ },
+ "ishaq_yaqub_6_1": {
+  "chars": 425,
+  "page": "ishaq-yaqub",
+  "sha1": "76486f34f1832ac4869365eaaa09dc2b7adce5f3"
+ },
+ "ishaq_yaqub_6_2": {
+  "chars": 188,
+  "page": "ishaq-yaqub",
+  "sha1": "8c1068e7dec5bf114144aaf1fd601d2b31c7df6b"
+ },
+ "ishaq_yaqub_7_1": {
+  "chars": 313,
+  "page": "ishaq-yaqub",
+  "sha1": "192ffbf28621f18355ac1a83f44beeac5605420b"
+ },
+ "ishaq_yaqub_7_2": {
+  "chars": 155,
+  "page": "ishaq-yaqub",
+  "sha1": "9de24acdf0245509a2483ab36b1a4d474ce0754b"
+ },
+ "ishaq_yaqub_8_1": {
+  "chars": 356,
+  "page": "ishaq-yaqub",
+  "sha1": "05cd6c6271c3fafffe577b969ce6841bd03f933a"
+ },
+ "ishaq_yaqub_8_2": {
+  "chars": 195,
+  "page": "ishaq-yaqub",
+  "sha1": "8962f3e6de386be1f3fade7b2b1a135d1e37266b"
+ },
+ "ismail_1_1": {
+  "chars": 373,
+  "page": "ismail",
+  "sha1": "aced19b1b397800897ad4a6c2e19650667abdbe8"
+ },
+ "ismail_1_2": {
+  "chars": 155,
+  "page": "ismail",
+  "sha1": "c3fd76a23db070b125e35eeaae654f4357a55342"
+ },
+ "ismail_2_1": {
+  "chars": 291,
+  "page": "ismail",
+  "sha1": "15b7d7bc349c9f4e8a396716c36660414a91c7f0"
+ },
+ "ismail_2_2": {
+  "chars": 129,
+  "page": "ismail",
+  "sha1": "411611442b46133a4d566756482da8cdee12fa02"
+ },
+ "ismail_2_3": {
+  "chars": 92,
+  "page": "ismail",
+  "sha1": "3ef7a60fa969a70d5d78387d589b22c484b49a70"
+ },
+ "ismail_2_4": {
+  "chars": 39,
+  "page": "ismail",
+  "sha1": "85db60671bcb79783ec6619b3c56f2ac092dfe7d"
+ },
+ "ismail_2_5": {
+  "chars": 19,
+  "page": "ismail",
+  "sha1": "69d21576b4c93bd698521e4fced6d3602205e921"
+ },
+ "ismail_2_6": {
+  "chars": 33,
+  "page": "ismail",
+  "sha1": "a1955ffca3957e42d58d72af4090bd93f18e2be1"
+ },
+ "ismail_2_7": {
+  "chars": 214,
+  "page": "ismail",
+  "sha1": "42e18255266bc77a0413e2e35ac9ba4a3674d17e"
+ },
+ "ismail_3_1": {
+  "chars": 410,
+  "page": "ismail",
+  "sha1": "78d7f4d877494e5593581bd168da0b0d5bc3efa9"
+ },
+ "ismail_3_2": {
+  "chars": 261,
+  "page": "ismail",
+  "sha1": "04c834820cb7be1bd5ffa7ebbbb507824366122e"
+ },
+ "ismail_3_3": {
+  "chars": 173,
+  "page": "ismail",
+  "sha1": "f54acfaf51259d71e61240b461d1625137400fd2"
+ },
+ "ismail_4_1": {
+  "chars": 339,
+  "page": "ismail",
+  "sha1": "527e0f0683c7dc8daaf2f167fe81945421b9a9a3"
+ },
+ "ismail_4_2": {
+  "chars": 127,
+  "page": "ismail",
+  "sha1": "36dfed84ad0632408f9ff69065d2d5d77edc51db"
+ },
+ "ismail_4_3": {
+  "chars": 103,
+  "page": "ismail",
+  "sha1": "d75852c9f6b61fd0ade01aa56d74874b38c30060"
+ },
+ "ismail_4_4": {
+  "chars": 101,
+  "page": "ismail",
+  "sha1": "e0abc672bebf57a2b5878795ddc11a82ac079b67"
+ },
+ "ismail_4_5": {
+  "chars": 204,
+  "page": "ismail",
+  "sha1": "495f10e53611a44f53a7cc40d52adee0b21bd99f"
+ },
+ "ismail_5_1": {
+  "chars": 255,
+  "page": "ismail",
+  "sha1": "50bc7e29579aeeb2bd922820b3f9b9a5b34e805c"
+ },
+ "ismail_5_2": {
+  "chars": 434,
+  "page": "ismail",
+  "sha1": "e7d4ecc9517c06f857224d241f25da0e505f9f69"
+ },
+ "ismail_5_3": {
+  "chars": 193,
+  "page": "ismail",
+  "sha1": "941618bd646fc991ee7f8143df80bc0d1ee6cb4c"
+ },
+ "ismail_6_1": {
+  "chars": 308,
+  "page": "ismail",
+  "sha1": "dc62d4870e38a84d05cc6560bf39d88e9d072b49"
+ },
+ "ismail_6_2": {
+  "chars": 181,
+  "page": "ismail",
+  "sha1": "48baee55343bd5d8ae912440919b4b49327a775d"
+ },
+ "ismail_7_1": {
+  "chars": 495,
+  "page": "ismail",
+  "sha1": "1017e0dae4dc40a30c6b7000218770f04d952495"
+ },
+ "ismail_7_2": {
+  "chars": 158,
+  "page": "ismail",
+  "sha1": "8683abca2c1c444698561247aeb7cfe6d43b820a"
+ },
+ "ismail_8_1": {
+  "chars": 408,
+  "page": "ismail",
+  "sha1": "f7335eb59e63026f3877d17ef9f0da02a94e0ef5"
+ },
+ "ismail_8_2": {
+  "chars": 190,
+  "page": "ismail",
+  "sha1": "c23ef7116ddd15dbad1d8cf127e38555469d68dc"
+ },
+ "lut_1_1": {
+  "chars": 239,
+  "page": "lut",
+  "sha1": "e42501b3377c3570ad24d7eb6c50684827f7c571"
+ },
+ "lut_1_2": {
+  "chars": 118,
+  "page": "lut",
+  "sha1": "ddb29ed043c36488808cb9d50823f7cd10b87300"
+ },
+ "lut_2_1": {
+  "chars": 243,
+  "page": "lut",
+  "sha1": "4767c7313c75f8f229d7bdb1c3aaebbcc325e6c4"
+ },
+ "lut_2_2": {
+  "chars": 130,
+  "page": "lut",
+  "sha1": "8e08ed7277ddc1d26472d55ed4d28b7304a4cf19"
+ },
+ "lut_3_1": {
+  "chars": 230,
+  "page": "lut",
+  "sha1": "3985fd2accf8c9cef96158a2d2de2c03c707e6ae"
+ },
+ "lut_3_2": {
+  "chars": 123,
+  "page": "lut",
+  "sha1": "3eb8a795564bae51d53a868f9fedb9fc5eb0a79a"
+ },
+ "lut_4_1": {
+  "chars": 269,
+  "page": "lut",
+  "sha1": "7af1ab03c2d55f6af89b188165710cf2c57d0f17"
+ },
+ "lut_4_2": {
+  "chars": 113,
+  "page": "lut",
+  "sha1": "b06de85254b6d9ea23888b91ae4fe2c6392b43d0"
+ },
+ "lut_5_1": {
+  "chars": 344,
+  "page": "lut",
+  "sha1": "03767f7a60c26430b7845885f9bbe60a00f9c566"
+ },
+ "lut_5_2": {
+  "chars": 136,
+  "page": "lut",
+  "sha1": "104193fe3fca335c847af630db9f97ee7c379d74"
+ },
+ "lut_6_1": {
+  "chars": 221,
+  "page": "lut",
+  "sha1": "ce359ec56820e5c4d3907db9f5e2b3d3db0edd9f"
+ },
+ "lut_6_2": {
+  "chars": 134,
+  "page": "lut",
+  "sha1": "b1f86b2859dc2616caf7917bb7ed130a640d09f7"
+ },
+ "musa_harun_10_1": {
+  "chars": 301,
+  "page": "musa-harun",
+  "sha1": "eb4493e4a5ed8b4402d7bc6c165a01465a5cc85f"
+ },
+ "musa_harun_10_2": {
+  "chars": 452,
+  "page": "musa-harun",
+  "sha1": "50cd34df8bad738ffe0613045162e0680b77d784"
+ },
+ "musa_harun_10_3": {
+  "chars": 198,
+  "page": "musa-harun",
+  "sha1": "e7a46ff9d887cbd3aa7dfbb53c99445a8efa8885"
+ },
+ "musa_harun_11_1": {
+  "chars": 443,
+  "page": "musa-harun",
+  "sha1": "c68fa66d72201a60d35a1fa2d3e615bcba5933f1"
+ },
+ "musa_harun_11_2": {
+  "chars": 196,
+  "page": "musa-harun",
+  "sha1": "cdea82dff3f20603ffcf0f37ba325409b74c84a5"
+ },
+ "musa_harun_12_1": {
+  "chars": 174,
+  "page": "musa-harun",
+  "sha1": "fb90312755073c7fbce9454b1b406cb4fd8a4a2f"
+ },
+ "musa_harun_12_2": {
+  "chars": 553,
+  "page": "musa-harun",
+  "sha1": "a7e725693ab478c0779e68167635dbde60c24d1a"
+ },
+ "musa_harun_12_3": {
+  "chars": 162,
+  "page": "musa-harun",
+  "sha1": "6419b0a04bd18d72854a4a0300c482fb7c12ac20"
+ },
+ "musa_harun_13_1": {
+  "chars": 317,
+  "page": "musa-harun",
+  "sha1": "f56c65c043b76489cf7b13f39942f60e4ab1b326"
+ },
+ "musa_harun_13_2": {
+  "chars": 445,
+  "page": "musa-harun",
+  "sha1": "b81ba3d0d709e757bbea0e76e1e0dc6233cecc32"
+ },
+ "musa_harun_13_3": {
+  "chars": 201,
+  "page": "musa-harun",
+  "sha1": "19ab60758c20fee097c65f23e2ea76f086e19e7b"
+ },
+ "musa_harun_14_1": {
+  "chars": 499,
+  "page": "musa-harun",
+  "sha1": "7bef54705f1f61fb6e7580ef5308d8f8d45b206f"
+ },
+ "musa_harun_14_2": {
+  "chars": 276,
+  "page": "musa-harun",
+  "sha1": "6a558cccb09ccbaff3b13d2830d210c0bc4da9c1"
+ },
+ "musa_harun_14_3": {
+  "chars": 309,
+  "page": "musa-harun",
+  "sha1": "59f1337be7377b2be3952899fe3095ec4e95f99f"
+ },
+ "musa_harun_14_4": {
+  "chars": 206,
+  "page": "musa-harun",
+  "sha1": "af1ac294e6d365fcca125103968ca23f30e6a79f"
+ },
+ "musa_harun_1_1": {
+  "chars": 477,
+  "page": "musa-harun",
+  "sha1": "b12d58ae7be61939267a0d07eb7852b701be5337"
+ },
+ "musa_harun_1_2": {
+  "chars": 157,
+  "page": "musa-harun",
+  "sha1": "bbccf03ce9a5fb8a9ddc7514415cf72c57da5a12"
+ },
+ "musa_harun_2_1": {
+  "chars": 457,
+  "page": "musa-harun",
+  "sha1": "3de673139c1d2ab2a76d2a8185342d2a83eb9805"
+ },
+ "musa_harun_2_2": {
+  "chars": 159,
+  "page": "musa-harun",
+  "sha1": "95dde1ce102872cafeef948d996cf3868cd4088e"
+ },
+ "musa_harun_3_1": {
+  "chars": 473,
+  "page": "musa-harun",
+  "sha1": "3373692dd2826f3a287773d041b20dfdb5bdaddf"
+ },
+ "musa_harun_3_2": {
+  "chars": 182,
+  "page": "musa-harun",
+  "sha1": "dc71619a20ed7f914f2473337557a84552cf650e"
+ },
+ "musa_harun_4_1": {
+  "chars": 319,
+  "page": "musa-harun",
+  "sha1": "c9cccc071571ba06436023acaa202d5d54ca1b65"
+ },
+ "musa_harun_4_2": {
+  "chars": 457,
+  "page": "musa-harun",
+  "sha1": "56155c50ceb99923e950c74794c807da607dfa6f"
+ },
+ "musa_harun_4_3": {
+  "chars": 197,
+  "page": "musa-harun",
+  "sha1": "1e84c8378e7c10f9f6fc3fd14fdf47e587b76f89"
+ },
+ "musa_harun_5_1": {
+  "chars": 278,
+  "page": "musa-harun",
+  "sha1": "cbb28fd3a5aca54cf807e05a79cac4136397fbcf"
+ },
+ "musa_harun_5_2": {
+  "chars": 722,
+  "page": "musa-harun",
+  "sha1": "fa16506269f9a2169873ad637d30da6264db48df"
+ },
+ "musa_harun_5_3": {
+  "chars": 189,
+  "page": "musa-harun",
+  "sha1": "5db0fc3f94c179d737cbc69979c08fbe376f1864"
+ },
+ "musa_harun_6_1": {
+  "chars": 334,
+  "page": "musa-harun",
+  "sha1": "4eef3fcdea6ab95be1e03c36cec218d70eb554d6"
+ },
+ "musa_harun_6_2": {
+  "chars": 146,
+  "page": "musa-harun",
+  "sha1": "1d9a40878dd404722816e4f4d17e797216e7a951"
+ },
+ "musa_harun_7_1": {
+  "chars": 376,
+  "page": "musa-harun",
+  "sha1": "50685654650d935e22f3c49335f661431bd6c7e6"
+ },
+ "musa_harun_7_2": {
+  "chars": 158,
+  "page": "musa-harun",
+  "sha1": "b67b0160bc22ea2adc718472d50ae64fd20ba16c"
+ },
+ "musa_harun_8_1": {
+  "chars": 484,
+  "page": "musa-harun",
+  "sha1": "50c47f799d80518c45b49f2b81c8d2d146ded2b0"
+ },
+ "musa_harun_8_2": {
+  "chars": 186,
+  "page": "musa-harun",
+  "sha1": "45aafa7226367450ff4fc3ae71338912375c4c5f"
+ },
+ "musa_harun_9_1": {
+  "chars": 439,
+  "page": "musa-harun",
+  "sha1": "202d2d90310e9a002edc53dc43740f08225ab4eb"
+ },
+ "musa_harun_9_2": {
+  "chars": 181,
+  "page": "musa-harun",
+  "sha1": "e4d59a64460a978d9a6f303469fa4cd2f824a6ef"
+ },
+ "musa_khidr_1_1": {
+  "chars": 448,
+  "page": "musa-khidr",
+  "sha1": "2b7ba40c7807d7dee3806b53b6045d3a30f513ac"
+ },
+ "musa_khidr_1_2": {
+  "chars": 166,
+  "page": "musa-khidr",
+  "sha1": "65512dcde43f949467174289bd38d6b57b0cdd69"
+ },
+ "musa_khidr_2_1": {
+  "chars": 405,
+  "page": "musa-khidr",
+  "sha1": "0ade58d1e4be656dec8150f43049da90469f9028"
+ },
+ "musa_khidr_2_2": {
+  "chars": 157,
+  "page": "musa-khidr",
+  "sha1": "addbc04e035f1ea906bd4439568856d47793b7f0"
+ },
+ "musa_khidr_3_1": {
+  "chars": 359,
+  "page": "musa-khidr",
+  "sha1": "ab8528597f2b3b95fe667ba7114c2656cbf9ac3d"
+ },
+ "musa_khidr_3_2": {
+  "chars": 72,
+  "page": "musa-khidr",
+  "sha1": "e06ec16402bf2a587c2752cecbd83753c77ab4c5"
+ },
+ "musa_khidr_3_3": {
+  "chars": 115,
+  "page": "musa-khidr",
+  "sha1": "362f0e2c7af57208d249a20a44f282c2c8420451"
+ },
+ "musa_khidr_3_4": {
+  "chars": 73,
+  "page": "musa-khidr",
+  "sha1": "929ae546e8f9ecb142cc02c01f244d31b4b3cf45"
+ },
+ "musa_khidr_3_5": {
+  "chars": 181,
+  "page": "musa-khidr",
+  "sha1": "f708968fab54f10b82ab1e60351187ac536e10ab"
+ },
+ "musa_khidr_4_1": {
+  "chars": 510,
+  "page": "musa-khidr",
+  "sha1": "fd000a7cb26e7aca2f4e3f69e8662e16b94f7225"
+ },
+ "musa_khidr_4_2": {
+  "chars": 227,
+  "page": "musa-khidr",
+  "sha1": "6c2b91f9a82bd65cc787a966e99629612ded80c0"
+ },
+ "musa_khidr_5_1": {
+  "chars": 331,
+  "page": "musa-khidr",
+  "sha1": "be6118199a9f038adcaa66c5eebbe9b93eb9c71c"
+ },
+ "musa_khidr_5_2": {
+  "chars": 267,
+  "page": "musa-khidr",
+  "sha1": "29694e7740f4bc8b64cc28e98b9fa5057740fc69"
+ },
+ "musa_khidr_5_3": {
+  "chars": 177,
+  "page": "musa-khidr",
+  "sha1": "3e6baff38b445c2b37f20f58fe22678ecf564925"
+ },
+ "musa_khidr_6_1": {
+  "chars": 268,
+  "page": "musa-khidr",
+  "sha1": "9f8a7a00169d2a168586ff9340b780f9f7bde788"
+ },
+ "musa_khidr_6_2": {
+  "chars": 365,
+  "page": "musa-khidr",
+  "sha1": "b71abffb70107bc5aac75d5040968211ee3ad78d"
+ },
+ "musa_khidr_6_3": {
+  "chars": 179,
+  "page": "musa-khidr",
+  "sha1": "0ebb086e9e474cdb93a45d4956fe3f41dae2eab3"
+ },
+ "nuh_1_1": {
+  "chars": 319,
+  "page": "nuh",
+  "sha1": "b79e193a52a90ad0a3bb00b54c2d1ebb2b19e599"
+ },
+ "nuh_1_2": {
+  "chars": 157,
+  "page": "nuh",
+  "sha1": "2043c618ff86d1045fbe9b088a604f4e349700ab"
+ },
+ "nuh_2_1": {
+  "chars": 188,
+  "page": "nuh",
+  "sha1": "1ba7c42b3f74de10c405ba7e893cbb3fed064a2a"
+ },
+ "nuh_2_2": {
+  "chars": 109,
+  "page": "nuh",
+  "sha1": "ebecf9afe8f313f8100512f13cb0049011d89a7c"
+ },
+ "nuh_3_1": {
+  "chars": 251,
+  "page": "nuh",
+  "sha1": "78bff4c684d4d75742ecb5553cf5b751ff69c929"
+ },
+ "nuh_3_2": {
+  "chars": 115,
+  "page": "nuh",
+  "sha1": "9697c90c28608f3f719c4be2d3d0595013d4a276"
+ },
+ "nuh_4_1": {
+  "chars": 231,
+  "page": "nuh",
+  "sha1": "11f47c401a944e61a8427d171bc720c3557e10b3"
+ },
+ "nuh_4_2": {
+  "chars": 166,
+  "page": "nuh",
+  "sha1": "86702f0f98c8333d7887bdf210fd5c2f757b51da"
+ },
+ "nuh_5_1": {
+  "chars": 456,
+  "page": "nuh",
+  "sha1": "b739b36d23e72c44838ceee73d6c9253045349e4"
+ },
+ "nuh_5_2": {
+  "chars": 146,
+  "page": "nuh",
+  "sha1": "f8bfab0a3545a2280f5fa4dad7aa6ed3518ae4be"
+ },
+ "nuh_6_1": {
+  "chars": 256,
+  "page": "nuh",
+  "sha1": "b878aa69055564b6e28751e27d06ec34ff6963ed"
+ },
+ "nuh_6_2": {
+  "chars": 119,
+  "page": "nuh",
+  "sha1": "e9d76fb38dda3b1485f1df74703c8ecd921e2052"
+ },
+ "nuh_7_1": {
+  "chars": 175,
+  "page": "nuh",
+  "sha1": "e73f712eb88340e1e077966483f65837c765ec13"
+ },
+ "nuh_7_2": {
+  "chars": 233,
+  "page": "nuh",
+  "sha1": "710826278a03c74c3ef2b96d94eedfa109c43f55"
+ },
+ "nuh_7_3": {
+  "chars": 75,
+  "page": "nuh",
+  "sha1": "8127ff281829a4a24d0f8367f66859cf454b7f8b"
+ },
+ "nuh_7_4": {
+  "chars": 61,
+  "page": "nuh",
+  "sha1": "aaf2bcd4c93c20ed4b5973dfa009e767d4c7b939"
+ },
+ "nuh_7_5": {
+  "chars": 72,
+  "page": "nuh",
+  "sha1": "cfe059eda779fda9404fbfd5a19462d5a7c9d278"
+ },
+ "nuh_7_6": {
+  "chars": 192,
+  "page": "nuh",
+  "sha1": "59991379683abe99cf6da652ff017e41d040f0eb"
+ },
+ "nuh_8_1": {
+  "chars": 236,
+  "page": "nuh",
+  "sha1": "9d55392f34cbb18053f545a27fc24a5b3e36b0e3"
+ },
+ "nuh_8_2": {
+  "chars": 109,
+  "page": "nuh",
+  "sha1": "5eae8db35330871acf7b0c3f111cbf22379909da"
+ },
+ "saleh_1_1": {
+  "chars": 324,
+  "page": "saleh",
+  "sha1": "2d650257d8e61eaf7e8417034725df622dbc6292"
+ },
+ "saleh_1_2": {
+  "chars": 119,
+  "page": "saleh",
+  "sha1": "b508f5b80eaa2cfb9cda5e56e400b5bfbd5741be"
+ },
+ "saleh_2_1": {
+  "chars": 243,
+  "page": "saleh",
+  "sha1": "a314ceeb8c7ed8843c7d6d6acba6077b6a206c22"
+ },
+ "saleh_2_2": {
+  "chars": 144,
+  "page": "saleh",
+  "sha1": "9d07782fc864c6081c82e111662687235b05ec89"
+ },
+ "saleh_3_1": {
+  "chars": 222,
+  "page": "saleh",
+  "sha1": "ca9f8a88714c059208af267293803306bb326647"
+ },
+ "saleh_3_2": {
+  "chars": 132,
+  "page": "saleh",
+  "sha1": "7cd01cc088ab838827ccea7fbacfc3d3a630a7b0"
+ },
+ "saleh_4_1": {
+  "chars": 209,
+  "page": "saleh",
+  "sha1": "56e5209b132a82a44e8e6e375ffb0afd470952ca"
+ },
+ "saleh_4_2": {
+  "chars": 123,
+  "page": "saleh",
+  "sha1": "af0137d5c051afc2269e05704681a5aa596f24a0"
+ },
+ "saleh_5_1": {
+  "chars": 184,
+  "page": "saleh",
+  "sha1": "da6dca959a20a29a4376321d281fb9006f7e92ab"
+ },
+ "saleh_5_2": {
+  "chars": 133,
+  "page": "saleh",
+  "sha1": "3cd450e91f066331fbaeddf688fd45e5aa8d76af"
+ },
+ "saleh_6_1": {
+  "chars": 205,
+  "page": "saleh",
+  "sha1": "a998d289822b7dee9f8b906849dbea8a781cd2b1"
+ },
+ "saleh_6_2": {
+  "chars": 117,
+  "page": "saleh",
+  "sha1": "c49e2f3836f88ce94aaae97dc8685544df53b999"
+ },
+ "shuayb_1_1": {
+  "chars": 439,
+  "page": "shuayb",
+  "sha1": "ff7f0d8b4b910d1822fb968cb2a60b389b8925d6"
+ },
+ "shuayb_1_2": {
+  "chars": 167,
+  "page": "shuayb",
+  "sha1": "97a3e21738ed988397fdd7b475d5aef60bf11428"
+ },
+ "shuayb_2_1": {
+  "chars": 387,
+  "page": "shuayb",
+  "sha1": "bd66e99274fefd04a0c6ef66e8a096f6df1711a1"
+ },
+ "shuayb_2_2": {
+  "chars": 158,
+  "page": "shuayb",
+  "sha1": "ab1bcc2c01a8b3478a5e281a4a46685b88b451c3"
+ },
+ "shuayb_3_1": {
+  "chars": 354,
+  "page": "shuayb",
+  "sha1": "7be50c15d1dc0ad77008c9406789ee9d511afd19"
+ },
+ "shuayb_3_2": {
+  "chars": 170,
+  "page": "shuayb",
+  "sha1": "4d574045fe93ebd9cbe530985fc5b58bb5b568dd"
+ },
+ "shuayb_4_1": {
+  "chars": 296,
+  "page": "shuayb",
+  "sha1": "55e5d944b6e46115d9798477fc6ade798c6480ff"
+ },
+ "shuayb_4_2": {
+  "chars": 187,
+  "page": "shuayb",
+  "sha1": "e2ec022f2b467b594e1f2088787d1d496c13f4b3"
+ },
+ "shuayb_4_3": {
+  "chars": 130,
+  "page": "shuayb",
+  "sha1": "4213ab0917ce1101170ec858078bbd4f87fdc1ea"
+ },
+ "shuayb_4_4": {
+  "chars": 104,
+  "page": "shuayb",
+  "sha1": "f640081c227b376a1494030445249e10d0028728"
+ },
+ "shuayb_4_5": {
+  "chars": 182,
+  "page": "shuayb",
+  "sha1": "72ea2f0a1ac0218d39c5fe03632c43b58af8fc94"
+ },
+ "shuayb_5_1": {
+  "chars": 368,
+  "page": "shuayb",
+  "sha1": "dad607751fd0f80b6bec0ca1ea9f990cbe78de95"
+ },
+ "shuayb_5_2": {
+  "chars": 182,
+  "page": "shuayb",
+  "sha1": "ef193abdfb76b979cd6b68073f7a23f809a77785"
+ },
+ "shuayb_6_1": {
+  "chars": 316,
+  "page": "shuayb",
+  "sha1": "5ba5199587b438bfec4516f0c058973ef2844249"
+ },
+ "shuayb_6_2": {
+  "chars": 440,
+  "page": "shuayb",
+  "sha1": "155695e1008fb7800511efc7f84f034512668a0c"
+ },
+ "shuayb_6_3": {
+  "chars": 172,
+  "page": "shuayb",
+  "sha1": "4a5a8b3165371ec19b5c254e001b58a58dcb7953"
+ },
+ "yusuf_1_1": {
+  "chars": 307,
+  "page": "yusuf",
+  "sha1": "151c63cf16abed6a25c61b2c1c10e300c61b0247"
+ },
+ "yusuf_1_2": {
+  "chars": 120,
+  "page": "yusuf",
+  "sha1": "986a34ba0429ee5cdb351457022f438e22e87dfe"
+ },
+ "yusuf_1_3": {
+  "chars": 92,
+  "page": "yusuf",
+  "sha1": "6d820e4cd1d835a29087d5cf1908cdd2b407ee49"
+ },
+ "yusuf_1_4": {
+  "chars": 162,
+  "page": "yusuf",
+  "sha1": "dc3b68743ea235e821f3d83bc94d61a71e87a412"
+ },
+ "yusuf_2_1": {
+  "chars": 403,
+  "page": "yusuf",
+  "sha1": "f6c6070449af0eba36986e63310d8e7224159e9c"
+ },
+ "yusuf_2_2": {
+  "chars": 174,
+  "page": "yusuf",
+  "sha1": "1c38c9d8574d24d77d46ceb5a44efa5c1fd268e2"
+ },
+ "yusuf_3_1": {
+  "chars": 452,
+  "page": "yusuf",
+  "sha1": "21985290bf5ae5d5df4b87791f8f932d45f7c285"
+ },
+ "yusuf_3_2": {
+  "chars": 175,
+  "page": "yusuf",
+  "sha1": "a963f948b6a620a3000d1de3f212f57bfa8e8cf5"
+ },
+ "yusuf_4_1": {
+  "chars": 316,
+  "page": "yusuf",
+  "sha1": "b4ac189c2f8b6220e0440bb2d8978ffc3e4eea21"
+ },
+ "yusuf_4_2": {
+  "chars": 428,
+  "page": "yusuf",
+  "sha1": "13860dc79d5d87a925defb2507c0d2b0b6624ab7"
+ },
+ "yusuf_4_3": {
+  "chars": 21,
+  "page": "yusuf",
+  "sha1": "62f14df2625b120fa5b82490b1abfedb5efa4237"
+ },
+ "yusuf_4_4": {
+  "chars": 102,
+  "page": "yusuf",
+  "sha1": "7f7ad27d727ca82b5f82f089184378499527ff55"
+ },
+ "yusuf_4_5": {
+  "chars": 174,
+  "page": "yusuf",
+  "sha1": "0766f539e81f678038989863fe33f55b5518227a"
+ },
+ "yusuf_5_1": {
+  "chars": 345,
+  "page": "yusuf",
+  "sha1": "52adeb1088e0fb5e923bf615b3b390c65fea2b72"
+ },
+ "yusuf_5_2": {
+  "chars": 203,
+  "page": "yusuf",
+  "sha1": "ce88cfa0e980250f85611684af3c6b99e7a0257c"
+ },
+ "yusuf_6_1": {
+  "chars": 375,
+  "page": "yusuf",
+  "sha1": "278c9a420fa5aa4ef85763250cc281e5ab296812"
+ },
+ "yusuf_6_2": {
+  "chars": 192,
+  "page": "yusuf",
+  "sha1": "6ee6bec5d6fc673dbf820457e453ee62f2b39e24"
+ },
+ "yusuf_7_1": {
+  "chars": 456,
+  "page": "yusuf",
+  "sha1": "b548c0c93eb9b118ecd8dd0abfe701834e09dad0"
+ },
+ "yusuf_7_2": {
+  "chars": 209,
+  "page": "yusuf",
+  "sha1": "351f6255a5876d576182aba05cc13ba1bd5c549e"
+ },
+ "yusuf_8_1": {
+  "chars": 469,
+  "page": "yusuf",
+  "sha1": "4374aec6973c6d6d40f6cece5ebcd7d24c34bda3"
+ },
+ "yusuf_8_2": {
+  "chars": 171,
+  "page": "yusuf",
+  "sha1": "3d768f0d4a5ae5422269d51c337d6dfb2e9c340a"
+ },
+ "yusuf_9_1": {
+  "chars": 295,
+  "page": "yusuf",
+  "sha1": "b1d74e2a4774bd7becf8316ef7f87e08d75a75a3"
+ },
+ "yusuf_9_2": {
+  "chars": 396,
+  "page": "yusuf",
+  "sha1": "620340864ebccb4967673ff98efec44e1114d8d6"
+ },
+ "yusuf_9_3": {
+  "chars": 354,
+  "page": "yusuf",
+  "sha1": "69b2d5c4ecc91f4ff55994025b23ccaccbe2d1c0"
+ },
+ "yusuf_9_4": {
+  "chars": 277,
+  "page": "yusuf",
+  "sha1": "0e896250096f8e2fa0bc48730f302336655c4f04"
+ }
+}
