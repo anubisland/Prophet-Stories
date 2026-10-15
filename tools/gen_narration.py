@@ -45,7 +45,11 @@ def clean(t):
 
 
 def collect():
-    """[{id, page, text, sha1}] لكل نص منطوق في كل صفحة قصة."""
+    """[{id, page, text, sha1}] لكل نص منطوق في كل صفحة قصة.
+
+    الأنماط تحتمل أي ترتيب للسمات: بعد إضافة الترجمة صار الوسم يحمل
+    data-en قبل data-audio، فنمطٌ يفترض ترتيبًا بعينه لا يجد شيئًا
+    ويبدو كأن كل الملفات يتيمة."""
     items = []
     for p in sorted(os.listdir(ROOT)):
         if not p.endswith(".html") or p in ("index.html", "intro.html"):
@@ -55,13 +59,13 @@ def collect():
                 r'<div class="stage" id="stage-\d+".*?(?=<div class="stage" id="stage-|\n</main>)',
                 s, re.S):
             b = m.group(0)
-            for em in re.finditer(r'<p class="narrative" data-audio="([^"]+)">(.*?)</p>', b, re.S):
+            for em in re.finditer(r'<p class="narrative"[^>]*?data-audio="([^"]+)"[^>]*?>(.*?)</p>', b, re.S):
                 items.append({"id": em.group(1), "page": p[:-5],
                               "text": clean(inner_text(em.group(2)))})
-            for em in re.finditer(r'<div class="line [a-z]+" data-audio="([^"]+)">(.*?)</div>', b, re.S):
+            for em in re.finditer(r'<div class="line [a-z]+"[^>]*?data-audio="([^"]+)"[^>]*?>(.*?)</div>', b, re.S):
                 items.append({"id": em.group(1), "page": p[:-5],
                               "text": clean(inner_text(em.group(2), (r"</span>",)))})
-            for em in re.finditer(r'<div class="lesson-box">.*?<p data-audio="([^"]+)">(.*?)</p>', b, re.S):
+            for em in re.finditer(r'<div class="lesson-box">.*?<p[^>]*?data-audio="([^"]+)"[^>]*?>(.*?)</p>', b, re.S):
                 items.append({"id": em.group(1), "page": p[:-5],
                               "text": clean("الدَّرْسُ الْمُسْتَفَادُ: " + inner_text(em.group(2)))})
     for it in items:

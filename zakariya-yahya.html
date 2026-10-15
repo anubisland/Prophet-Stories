@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قصص الأنبياء — زكريا ويحيى عليهما السلام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0D0A;
+    --panel:#0F231A;
+    --panel-2:#0C1A13;
+    --panel-border:rgba(217,167,59,.28);
+    --gold:#D9A73B;
+    --gold-soft:#E8C874;
+    --text:#ECE8DC;
+    --text-muted:#9C9686;
+    --green-deep:#0B3324;
+    --accent-son:#8B4A3C;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{min-height:100%;}
+  body{
+    font-family:'Cairo', sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.85;
+    padding-bottom:calc(114px + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Persistent head: topbar + hero + map, always visible */
+  .sticky-head{
+    position:sticky; top:0; z-index:20;
+    background:var(--bg);
+    border-bottom:1px solid var(--panel-border);
+  }
+
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:10px 18px;
+  }
+  .pill{
+    font-size:12px; font-weight:700; padding:7px 14px; border-radius:999px;
+    border:1px solid var(--panel-border); color:var(--gold-soft); background:var(--panel);
+  }
+  .pill.gold{background:var(--gold-soft); color:#1A1405; border:none;}
+
+  .hero{text-align:center; padding:6px 20px 4px;}
+  .hero h1{
+    font-size:clamp(20px,6vw,28px); font-weight:800; color:var(--gold-soft);
+    text-shadow:0 0 14px rgba(217,167,59,.25);
+  }
+  .hero .sub{font-size:12px; color:var(--text-muted); margin-top:2px;}
+
+  .map-card{
+    position:relative;
+    background:var(--panel);
+    padding:10px 14px 12px;
+  }
+  .map-card .map-top{
+    display:flex; justify-content:flex-start; align-items:center; margin-bottom:6px;
+    font-size:12.5px; color:var(--gold-soft); font-weight:700;
+  }
+  .map-card svg{display:block; width:100%; height:auto;}
+  .marker{opacity:.4; transition:opacity .35s ease;}
+  .marker.hot{opacity:1; animation:blinkMarker 1.3s ease-in-out infinite;}
+  @keyframes blinkMarker{
+    0%,100%{opacity:1;}
+    50%{opacity:.35;}
+  }
+  .marker.hot circle, .marker.hot rect{filter:drop-shadow(0 0 6px rgba(217,167,59,.9));}
+  .stage-overlay-badge{
+    position:absolute; top:38px; left:20px;
+    background:rgba(12,26,19,.85); border:1px solid var(--panel-border); border-radius:8px;
+    padding:5px 10px; font-size:11px; color:var(--text-muted); font-weight:700;
+  }
+
+  main{max-width:760px; margin:0 auto; padding:16px 16px 10px;}
+
+  /* Stage */
+  .stage{display:none;}
+  .stage.shown{display:block;}
+  .stage-card{
+    background:var(--panel); border:1px solid var(--panel-border); border-radius:14px;
+    padding:18px 16px;
+  }
+  .stage-top{display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;}
+  .stage-badge{
+    font-size:11px; font-weight:700; color:#1A1405; background:var(--gold-soft);
+    padding:4px 12px; border-radius:999px;
+  }
+  .stage-card h3{font-size:17px; font-weight:800; color:var(--text); margin-bottom:10px;}
+  .narrative{font-size:14.5px; color:var(--text); opacity:.92; margin-bottom:14px;}
+  .narrative b{color:var(--gold-soft); font-weight:700;}
+
+  .ayah-box{
+    position:relative;
+    background:var(--green-deep); border:1px solid var(--panel-border); border-radius:10px;
+    padding:36px 16px 16px; text-align:center; margin-bottom:14px;
+  }
+  .ayah-box .txt{font-size:16.5px; color:var(--gold-soft); font-weight:700; margin-bottom:8px;}
+  .ayah-box .ref{font-size:11.5px; color:var(--text-muted);}
+  .ayah-listen{
+    position:absolute; top:8px; left:10px;
+    background:none; border:1px solid var(--panel-border); color:var(--gold-soft);
+    border-radius:999px; padding:4px 10px; font-size:11px; font-weight:700;
+    font-family:inherit; cursor:pointer;
+  }
+
+  .dialogue{display:flex; flex-direction:column; gap:8px; margin-bottom:14px;}
+  .dialogue .line{font-size:13.5px; padding:10px 12px; border-radius:8px; max-width:88%;}
+  .dialogue .son{background:rgba(139,74,60,.18); border:1px solid rgba(139,74,60,.4); align-self:flex-start;}
+  .dialogue .nuh{background:rgba(217,167,59,.1); border:1px solid var(--panel-border); align-self:flex-end;}
+  .dialogue .who{display:block; font-size:11px; color:var(--text-muted); margin-bottom:4px; font-weight:700;}
+
+  .chars-line{font-size:12px; color:var(--text-muted); margin-bottom:14px; line-height:1.7;}
+  .chars-line b{color:var(--gold-soft); font-weight:700;}
+  .people-row{display:flex; gap:10px; overflow-x:auto; margin-bottom:14px; padding-bottom:2px;}
+  .person{
+    flex:0 0 auto; width:118px; background:var(--panel-2); border:1px solid var(--panel-border);
+    border-radius:10px; padding:12px 10px; text-align:center;
+  }
+  .person .avatar{
+    width:34px; height:34px; border-radius:50%; margin:0 auto 6px;
+    display:flex; align-items:center; justify-content:center; font-size:15px;
+    background:var(--gold-soft); color:#1A1405; font-weight:800;
+  }
+  .person h5{font-size:12px; font-weight:700; margin-bottom:3px;}
+  .person p{font-size:10.5px; color:var(--text-muted); line-height:1.5;}
+
+  .lesson-box{
+    background:rgba(217,167,59,.08); border-inline-start:3px solid var(--gold);
+    border-radius:8px; padding:12px 14px; margin-bottom:12px;
+  }
+  .lesson-box .label{font-size:11px; color:var(--gold-soft); font-weight:700; margin-bottom:4px;}
+  .lesson-box p{font-size:13px;}
+
+  .sources-row{display:flex; flex-wrap:wrap; gap:8px;}
+  .source-chip{
+    font-size:11px; color:var(--text-muted); background:var(--panel-2);
+    border:1px solid var(--panel-border); border-radius:999px; padding:5px 12px;
+  }
+
+
+  /* ——— حدّ الخريطة: نسبة من الشاشة وسقف مطلق معًا ———
+     34vh وحدها تعني ٢٩٢ بكسل على شاشة ٨٦٠ — فتبتلع الشاشة.
+     min() تجعلها تتبع الشاشة على الصغير وتتوقف عن النمو على الكبير. */
+  .map-card svg{max-height:clamp(175px, 38vh, 340px);
+                max-width:calc(clamp(175px, 38vh, 340px) * 2.7);
+                margin-inline:auto;}
+  @media (max-height: 820px){
+    .hero{padding:3px 20px 2px;}
+    .hero h1{font-size:clamp(17px,4.6vw,23px);}
+    .hero .sub{font-size:11px;}
+    .map-card{padding:6px 14px 8px;}
+    .map-card svg{max-height:clamp(165px, 34vh, 300px); max-width:calc(clamp(165px, 34vh, 300px) * 2.7);}
+  }
+  @media (max-height: 640px){
+    .topbar{padding:6px 14px;}
+    .pill{padding:5px 11px; font-size:11px;}
+    .hero .sub{display:none;}
+    .map-card svg{max-height:clamp(150px, 30vh, 240px); max-width:calc(clamp(150px, 30vh, 240px) * 2.7);}
+    .stage-overlay-badge{top:30px;}
+  }
+  @media (max-height: 500px){
+    .hero h1{font-size:16px;}
+    .map-card svg{max-height:clamp(120px, 28vh, 190px); max-width:calc(clamp(120px, 28vh, 190px) * 2.7);}
+    .map-card .map-top{font-size:11px; margin-bottom:3px;}
+  }
+
+  .control-bar{
+    position:fixed; bottom:0; left:0; right:0; z-index:20;
+    background:#0C1712; border-top:1px solid var(--panel-border);
+    padding:5px 12px calc(5px + env(safe-area-inset-bottom, 0px));
+  }
+  .control-bar .buttons{display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:4px;}
+  .ctrl{
+    background:var(--panel); border:1px solid var(--panel-border); color:var(--text);
+    border-radius:999px; padding:6px 13px; font-family:inherit; font-size:12px; line-height:1.15;
+    font-weight:700; cursor:pointer;
+  }
+  .ctrl.play{background:var(--gold-soft); color:#1A1405; border:none; padding:7px 19px;}
+  .stage-dots{display:flex; justify-content:center; gap:5px; flex-wrap:wrap;}
+  .dot{
+    width:18px; height:18px; border-radius:50%; line-height:1; border:1px solid var(--panel-border);
+    background:var(--panel-2); color:var(--text-muted); font-size:10px; font-weight:700;
+    display:flex; align-items:center; justify-content:center; cursor:pointer;
+  }
+  .dot.active{background:var(--gold-soft); color:#1A1405; border:none;}
+
+  /* القصص الطويلة تبلغ أربع عشرة مرحلة، فتلتفّ دوائرها سطرين على الشاشات
+     الضيقة جدًا فيقفز الشريط من ٦٠ إلى ٩٧ بكسل. تُصغَّر الدوائر هناك.
+     ملاحظة: هذا الاستعلام يجب أن يبقى بعد قاعدة .dot الأساسية — @media
+     لا تزيد الأولوية، فالقاعدة الأخيرة ترتيبًا هي التي تفوز. */
+  @media (max-width: 380px){
+    .stage-dots{gap:3px;}
+    .dot{width:15px; height:15px; font-size:8.5px;}
+    .ctrl{padding:5px 10px;}
+    .ctrl.play{padding:6px 14px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="topbar">
+    <button class="pill gold" id="langBtn" onclick="toggleLang()">English</button>
+    <a class="pill" href="index.html" style="text-decoration:none;" data-en="Zechariah and John, peace be upon them · Home">→ زكريا ويحيى ← الرئيسية</a>
+  </div>
+  <div class="hero">
+    <h1 data-en="The Story of Zechariah and John, peace be upon them">قصة زكريا ويحيى عليهما السلام</h1>
+    <p class="sub" data-en="A prayer in old age answered — and peace in life's most vulnerable moments">دعاء في الكبر يُستجاب — وسلام في أحرج اللحظات</p>
+  </div>
+  <div class="map-card">
+    <div class="map-top"><span data-en="Zechariah and Yahya, peace be upon them 🗺️">زكريا ويحيى عليهما السلام 🗺️</span></div>
+    <span class="stage-overlay-badge" id="stageBadge">المرحلة ١ من ٥</span>
+    <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="bgmap" cx="50%" cy="35%" r="80%">
+          <stop offset="0%" stop-color="#211a10"/>
+          <stop offset="100%" stop-color="#0D0A06"/>
+        </radialGradient>
+      </defs>
+      <rect width="700" height="200" fill="url(#bgmap)"/>
+      <path d="M22 40 L32 55 L22 70 L12 55 Z" fill="none" stroke="#D9A73B" stroke-width="1" opacity=".45"/>
+      <path d="M678 40 L688 55 L678 70 L668 55 Z" fill="none" stroke="#D9A73B" stroke-width="1" opacity=".45"/>
+      <g class="marker" id="mk-jerusalem">
+        <rect x="335" y="110" width="30" height="26" fill="#1A1405" stroke="#D9A73B" stroke-width="1.5"/>
+        <rect x="335" y="118" width="30" height="6" fill="#D9A73B"/>
+        <text x="350" y="156" text-anchor="middle" font-size="12.5" fill="#E8C874" font-family="Cairo" font-weight="700" data-en="Jerusalem">بيت المقدس</text>
+        <text x="350" y="170" text-anchor="middle" font-size="10" fill="#9C9686" font-family="Cairo" data-en="The Mihrab of Zechariah">محراب زكريا</text>
+      </g>
+      <circle cx="655" cy="35" r="16" fill="#0F231A" stroke="#D9A73B" stroke-width="1"/>
+      <text x="655" y="40" text-anchor="middle" font-size="11" fill="#E8C874" font-family="Cairo" font-weight="700" data-en="Sh">ش</text>
+    </svg>
+  </div>
+</div>
+
+<main>
+
+  <div class="stage" id="stage-1" data-map="jerusalem">
+    <div class="stage-card">
+      <div class="stage-top"><h3 data-en="Zakariya's Prayer for an Heir">دعاء زكريا للذرية</h3><span class="stage-badge">١ / ٥</span></div>
+      <p class="narrative" data-en="Zechariah, peace be upon him, was the guarantor of Mary, peace be upon her, and when he saw what God was providing her with fruits in other than At that time, his heart was moved to pray for himself that God would bless him with good offspring, despite his old age and the weakness of his body." data-audio="zakariya_yahya_1_1">كَانَ زَكَرِيَّا عَلَيْهِ السَّلَامُ كَافِلَ مَرْيَمَ عَلَيْهَا السَّلَامُ، فَلَمَّا رَأَى مَا يَرْزُقُهَا اللَّهُ مِنَ الثِّمَارِ فِي غَيْرِ أَوَانِهَا، تَحَرَّكَ قَلْبُهُ بِالدُّعَاءِ لِنَفْسِهِ أَنْ يَرْزُقَهُ اللَّهُ ذُرِّيَّةً صَالِحَةً رَغْمَ كِبَرِ سِنِّهِ وَوَهْنِ جَسَدِهِ.</p>
+      <div class="ayah-box" data-surah="19" data-ayah-start="4" data-ayah-end="4">
+        <button class="ayah-listen" onclick="playAyahBox(this)" data-en="🎧 Al-Husary Recitation">🎧 تلاوة الحصري</button>
+        <div class="txt">قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُن بِدُعَائِكَ رَبِّ شَقِيًّا</div>
+        <div class="ayah-translation" lang="en" dir="ltr">He said, &quot;My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy.</div>
+        <div class="ref" data-en="Surat Maryam - Verse 4">سورة مريم — الآية ٤</div>
+      </div>
+      <div class="lesson-box"><div class="label" data-en="💡 Lesson">💡 الدرس المستفاد</div><p data-en="Supplication in old age and when the body is weak does not prevent one from hoping for an answer" data-audio="zakariya_yahya_1_2">الدُّعَاءُ فِي الْكِبَرِ وَعِنْدَ وَهْنِ الْجَسَدِ لَا يَمْنَعُ مِنْ رَجَاءِ الْإِجَابَةِ</p></div>
+      <div class="sources-row"><span class="source-chip" data-en="📖 Tafsir Ibn Kathir - Surat Maryam">📖 تفسير ابن كثير — سورة مريم</span></div>
+    </div>
+  </div>
+
+  <div class="stage" id="stage-2" data-map="jerusalem">
+    <div class="stage-card">
+      <div class="stage-top"><h3 data-en="The Glad Tidings of John">البشارة بيحيى</h3><span class="stage-badge">٢ / ٥</span></div>
+      <p class="narrative" data-en="God answered the supplication of Zechariah, And he gave him good news of a boy named Yahya. No one with this name had preceded him, out of a special honor for him from God." data-audio="zakariya_yahya_2_1">اسْتَجَابَ اللَّهُ دُعَاءَ زَكَرِيَّا، وَبَشَّرَهُ بِغُلَامٍ اسْمُهُ يَحْيَى، لَمْ يَسْبِقْهُ أَحَدٌ إِلَى هَذَا الِاسْمِ، تَكْرِيمًا خَاصًّا لَهُ مِنَ اللَّهِ.</p>
+      <div class="ayah-box" data-surah="19" data-ayah-start="7" data-ayah-end="7">
+        <button class="ayah-listen" onclick="playAyahBox(this)" data-en="🎧 Al-Husary Recitation">🎧 تلاوة الحصري</button>
+        <div class="txt">يَا زَكَرِيَّا إِنَّا نُبَشِّرُكَ بِغُلَامٍ اسْمُهُ يَحْيَىٰ لَمْ نَجْعَل لَّهُ مِن قَبْلُ سَمِيًّا</div>
+        <div class="ayah-translation" lang="en" dir="ltr">[He was told], &quot;O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.&quot;</div>
+        <div class="ref" data-en="Surah Maryam — Verse 7">سورة مريم — الآية ٧</div>
+      </div>
+      <div class="lesson-box"><div class="label" data-en="💡 Lesson">💡 الدرس المستفاد</div><p data-en="The answer to supplication may come in a way that exceeds the supplicator’s imagination and expectation." data-audio="zakariya_yahya_2_2">اسْتِجَابَةُ الدُّعَاءِ قَدْ تَأْتِي بِصُورَةٍ تَفُوقُ تَصَوُّرَ الدَّاعِي وَتَوَقُّعَهُ</p></div>
+      <div class="sources-row"><span class="source-chip" data-en="📖 Tafsir Ibn Kathir - Surat Maryam">📖 تفسير ابن كثير — سورة مريم</span></div>
+    </div>
+  </div>
+
+  <div class="stage" id="stage-3" data-map="jerusalem">
+    <div class="stage-card">
+      <div class="stage-top"><h3 data-en="He Asked for a Sign">طلب الآية</h3><span class="stage-badge">٣ / ٥</span></div>
+      <p class="narrative" data-en="Zechariah was astonished at this good news due to his sterility. His wife and his old age, so God told him that the matter was easy for him as he himself created him from nothing, so Zechariah asked for a sign to reassure him. It was in his heart, so God made it a sign that he would not speak to people for three nights while he was free of the illness." data-audio="zakariya_yahya_3_1">تَعَجَّبَ زَكَرِيَّا مِنْ هَذِهِ الْبِشَارَةِ نَظَرًا لِعُقْمِ زَوْجَتِهِ وَكِبَرِ سِنِّهِ، فَأَخْبَرَهُ اللَّهُ أَنَّ الْأَمْرَ هَيِّنٌ عَلَيْهِ كَمَا خَلَقَهُ هُوَ نَفْسَهُ مِنَ الْعَدَمِ، فَطَلَبَ زَكَرِيَّا عَلَامَةً يَطْمَئِنُّ بِهَا قَلْبُهُ، فَجَعَلَ اللَّهُ عَلَامَتَهُ أَلَّا يَتَكَلَّمَ مَعَ النَّاسِ ثَلَاثَ لَيَالٍ وَهُوَ سَلِيمٌ مِنَ الْعِلَّةِ.</p>
+      <div class="ayah-box" data-surah="19" data-ayah-start="8" data-ayah-end="10">
+        <button class="ayah-listen" onclick="playAyahBox(this)" data-en="🎧 Al-Husary Recitation">🎧 تلاوة الحصري</button>
+        <div class="txt">قَالَ رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَكَانَتِ امْرَأَتِي عَاقِرًا وَقَدْ بَلَغْتُ مِنَ الْكِبَرِ عِتِيًّا ۝ قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَيَّ هَيِّنٌ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْئًا ۝ قَالَ رَبِّ اجْعَل لِّي آيَةً ۚ قَالَ آيَتُكَ أَلَّا تُكَلِّمَ النَّاسَ ثَلَاثَ لَيَالٍ سَوِيًّا</div>
+        <div class="ayah-translation" lang="en" dir="ltr">He said, &quot;My Lord, how will I have a boy when my wife has been barren and I have reached extreme old age?&quot; [An angel] said, &quot;Thus [it will be]; your Lord says, &#39;It is easy for Me, for I created you before, while you were nothing.&#39; &quot; [Zechariah] said, &quot;My Lord, make for me a sign.&quot; He said, &quot;Your sign is that you will not speak to the people for three nights, [being] sound.&quot;</div>
+        <div class="ref" data-en="Surat Maryam — Verses 8-10">سورة مريم — الآيات ٨-١٠</div>
+      </div>
+      <div class="lesson-box"><div class="label" data-en="💡 Lesson">💡 الدرس المستفاد</div><p data-en="Seeking heart reassurance after answering a supplication is not a doubt, rather it is from the Sunnah of the Prophets" data-audio="zakariya_yahya_3_2">طَلَبُ الِاطْمِئْنَانِ الْقَلْبِيِّ بَعْدَ إِجَابَةِ الدُّعَاءِ لَيْسَ شَكًّا، بَلْ هُوَ مِنْ سُنَّةِ الْأَنْبِيَاءِ</p></div>
+      <div class="sources-row"><span class="source-chip" data-en="📖 Tafsir Ibn Kathir - Surat Maryam">📖 تفسير ابن كثير — سورة مريم</span></div>
+    </div>
+  </div>
+
+  <div class="stage" id="stage-4" data-map="jerusalem">
+    <div class="stage-card">
+      <div class="stage-top"><h3 data-en="The Qualities of John">صفات يحيى</h3><span class="stage-badge">٤ / ٥</span></div>
+      <p class="narrative" data-en="A command Yahya, from his childhood, was taught to study the Torah diligently and diligently, so God gave him wisdom while he was a boy, and described him with mercy and charity. And piety, and being kind to his parents, and staying away from tyranny and disobedience." data-audio="zakariya_yahya_4_1">أُمِرَ يَحْيَى مُنْذُ صِغَرِهِ أَنْ يَأْخُذَ التَّوْرَاةَ بِجِدٍّ وَاجْتِهَادٍ، فَآتَاهُ اللَّهُ الْحُكْمَ وَهُوَ صَبِيٌّ، وَوَصَفَهُ بِالرَّحْمَةِ وَالزَّكَاةِ وَالتَّقْوَى، وَبِرِّهِ بِوَالِدَيْهِ، وَبُعْدِهِ عَنِ الْجَبَرُوتِ وَالْعِصْيَانِ.</p>
+      <div class="ayah-box" data-surah="19" data-ayah-start="12" data-ayah-end="14">
+        <button class="ayah-listen" onclick="playAyahBox(this)" data-en="🎧 Al-Husary Recitation">🎧 تلاوة الحصري</button>
+        <div class="txt">يَا يَحْيَىٰ خُذِ الْكِتَابَ بِقُوَّةٍ ۖ وَآتَيْنَاهُ الْحُكْمَ صَبِيًّا ۝ وَحَنَانًا مِّن لَّدُنَّا وَزَكَاةً ۖ وَكَانَ تَقِيًّا ۝ وَبَرًّا بِوَالِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا</div>
+        <div class="ayah-translation" lang="en" dir="ltr">[Allah] said, &quot;O John, take the Scripture with determination.&quot; And We gave him judgement [while yet] a boy And affection from Us and purity, and he was fearing of Allah And dutiful to his parents, and he was not a disobedient tyrant.</div>
+        <div class="ref" data-en="Surat Maryam — Verses 12-14">سورة مريم — الآيات ١٢-١٤</div>
+      </div>
+      <div class="lesson-box"><div class="label" data-en="💡 Lesson">💡 الدرس المستفاد</div><p data-en="Young age does not prevent the attainment of wisdom and piety, if God grants success" data-audio="zakariya_yahya_4_2">صِغَرُ السِّنِّ لَا يَمْنَعُ مِنْ بُلُوغِ الْحِكْمَةِ وَالتَّقْوَى إِذَا وَفَّقَ اللَّهُ</p></div>
+      <div class="sources-row"><span class="source-chip" data-en="📖 Tafsir Ibn Kathir - Surat Maryam">📖 تفسير ابن كثير — سورة مريم</span></div>
+    </div>
+  </div>
+
+  <div class="stage" id="stage-5" data-map="jerusalem">
+    <div class="stage-card">
+      <div class="stage-top"><h3 data-en="Peace Be upon Him in His Three Stages">السلام عليه في أحواله الثلاثة</h3><span class="stage-badge">٥ / ٥</span></div>
+      <p class="narrative" data-en="May God honor Yahya in peace It is special for him in three decisive moments: the day he was born, the day he dies, and the day he is resurrected, and these are the most lonely times for a person. So God made it safe and sound for him." data-audio="zakariya_yahya_5_1">أَكْرَمَ اللَّهُ يَحْيَى بِسَلَامٍ خَاصٍّ عَلَيْهِ فِي ثَلَاثِ لَحَظَاتٍ مَفْصِلِيَّةٍ: يَوْمَ وُلِدَ، وَيَوْمَ يَمُوتُ، وَيَوْمَ يُبْعَثُ حَيًّا، وَهِيَ أَشَدُّ الْأَوْقَاتِ وَحْشَةً عَلَى الْإِنْسَانِ، فَجَعَلَهَا اللَّهُ لَهُ أَمَانًا وَسَلَامًا.</p>
+      <div class="ayah-box" data-surah="19" data-ayah-start="15" data-ayah-end="15">
+        <button class="ayah-listen" onclick="playAyahBox(this)" data-en="🎧 Al-Husary Recitation">🎧 تلاوة الحصري</button>
+        <div class="txt">وَسَلَامٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا</div>
+        <div class="ayah-translation" lang="en" dir="ltr">And peace be upon him the day he was born and the day he dies and the day he is raised alive.</div>
+        <div class="ref" data-en="Surat Maryam - Verse 15">سورة مريم — الآية ١٥</div>
+      </div>
+      <div class="lesson-box"><div class="label" data-en="💡 Lesson">💡 الدرس المستفاد</div><p data-en="The most lonely moments for a person, God may make them for His friends safety, not fear" data-audio="zakariya_yahya_5_2">أَشَدُّ اللَّحَظَاتِ وَحْشَةً عَلَى الْإِنْسَانِ قَدْ يَجْعَلُهَا اللَّهُ لِأَوْلِيَائِهِ أَمَانًا لَا خَوْفًا</p></div>
+      <div class="sources-row"><span class="source-chip" data-en="📖 Tafsir Ibn Kathir - Surat Maryam">📖 تفسير ابن كثير — سورة مريم</span></div>
+    </div>
+  </div>
+
+</main>
+
+<audio id="quranAudio" style="display:none"></audio>
+
+<div class="control-bar">
+  <div class="buttons">
+    <button class="ctrl" onclick="goto(1)" data-en="Next ▶">التالي ▶</button>
+    <button class="ctrl play" id="playBtn" onclick="toggleSpeak()" data-en="🔊 Play full narration">🔊 تشغيل السرد الكامل</button>
+    <button class="ctrl" onclick="goto(-1)" data-en="◀ Previous">◀ السابق</button>
+  </div>
+  <div class="stage-dots" id="dots"></div>
+</div>
+
+<script>
+const total = 5;
+let current = 1;
+let currentLang='ar';
+try{currentLang=localStorage.getItem('lang')||'ar';}catch(e){}
+let playing = false;
+let stopRequested = false;
+const audioEl = document.getElementById('quranAudio');
+
+const dotsEl = document.getElementById('dots');
+for(let i=1;i<=total;i++){
+  const d = document.createElement('div');
+  d.className = 'dot' + (i===1 ? ' active' : '');
+  d.textContent = i;
+  d.onclick = () => { stopPlayback(); setCurrent(i); };
+  dotsEl.appendChild(d);
+}
+
+function setCurrent(n){
+  current = Math.min(total, Math.max(1, n));
+  document.querySelectorAll('.dot').forEach((d,i)=> d.classList.toggle('active', i+1===current));
+  document.querySelectorAll('.stage').forEach(s=> s.classList.remove('shown'));
+  const stageEl = document.getElementById('stage-'+current);
+  stageEl.classList.add('shown');
+  document.getElementById('stageBadge').textContent = currentLang==='en' ? `Stage ${current} of ${total}` : 'المرحلة ' + toArabicNum(current) + ' من ' + toArabicNum(total);
+  document.querySelectorAll('.marker').forEach(m=> m.classList.remove('hot'));
+  const mk = document.getElementById('mk-'+stageEl.dataset.map);
+  if(mk) mk.classList.add('hot');
+  window.scrollTo({top:0, behavior:'instant'});
+}
+
+function toArabicNum(n){
+  const map=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  return String(n).split('').map(d=>map[+d]).join('');
+}
+
+function goto(delta){ stopPlayback(); setCurrent(current+delta); }
+
+function pad(n,len){ return String(n).padStart(len,'0'); }
+function ayahUrl(surah,ayah){ return `https://everyayah.com/data/Husary_128kbps/${pad(surah,3)}${pad(ayah,3)}.mp3`; }
+
+/* ——— السرد العربي بصوت شاكر المصري ———
+   أصوات speechSynthesis العربية على الأجهزة محلية آلية (Naayf وHoda) ولا شاكر
+   فيها، فالعربي يأتي من ملفات مولّدة مسبقًا بـ edge-tts (ar-EG-ShakirNeural).
+   الملف يُستعمل في وضع العربية فقط: عند التبديل للإنجليزية يصير innerText
+   إنجليزيًا بينما الملف عربي، فلو شُغّل لنُطق نصٌّ غير المعروض.
+   الإنجليزية تبقى على صوت الجهاز. وإن غاب الملف أو فشل، يُقرأ بصوت الجهاز. */
+let narrAudio = null;
+
+function stopNarration(){
+  if(narrAudio){ narrAudio.pause(); narrAudio.src=''; narrAudio = null; }
+}
+
+/* تصفية الرموز التعبيرية قبل النطق — وإلا نطق المحرك اسم الرمز */
+function stripEmoji(text){
+  return text.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2190}-\u{21FF}]/gu, '');
+}
+
+function playNarrationFile(url){
+  return new Promise(resolve=>{
+    const a = new Audio(url);
+    let settled = false;
+    const finish = ok => { if(!settled){ settled = true; narrAudio = null; resolve(ok); } };
+    a.addEventListener('ended', ()=> finish(true));
+    a.addEventListener('error', ()=> finish(false));
+    narrAudio = a;
+    a.play().catch(()=> finish(false));
+  });
+}
+
+function speakWithDevice(clean){
+  return new Promise(resolve=>{
+    if(!('speechSynthesis' in window)){ resolve(); return; }
+    const u = new SpeechSynthesisUtterance(clean);
+    const en = (typeof currentLang !== 'undefined' && currentLang === 'en');
+    u.lang = en ? 'en-US' : 'ar-SA';
+    u.rate = 0.92;
+    const voices = speechSynthesis.getVoices();
+    const v = voices.find(x=> x.lang && x.lang.startsWith(en ? 'en' : 'ar'));
+    if(v) u.voice = v;
+    u.onend = resolve; u.onerror = resolve;
+    speechSynthesis.speak(u);
+  });
+}
+
+async function speakText(text, audioId){
+  const clean = stripEmoji(text).trim();
+  if(!clean || stopRequested) return;
+  const arabic = (typeof currentLang === 'undefined') || currentLang === 'ar';
+  if(audioId && arabic){
+    const ok = await playNarrationFile('audio/ar/' + audioId + '.mp3');
+    if(ok || stopRequested) return;
+  }
+  return speakWithDevice(clean);
+}
+
+function playUrl(url){
+  return new Promise(resolve=>{
+    audioEl.src=url;
+    audioEl.onended=resolve;
+    audioEl.onerror=resolve;
+    audioEl.play().catch(()=>resolve());
+  });
+}
+
+async function playAyahRange(surah,start,end){
+  for(let a=start; a<=end && !stopRequested; a++){
+    await playUrl(ayahUrl(surah,a));
+  }
+}
+
+function playAyahBox(btn){
+  stopPlayback();
+  const box = btn.closest('.ayah-box');
+  const s = parseInt(box.dataset.surah);
+  const a1 = parseInt(box.dataset.ayahStart);
+  const a2 = parseInt(box.dataset.ayahEnd || box.dataset.ayahStart);
+  (async()=>{await playAyahRange(s,a1,a2); if(currentLang==='en') await speakEnglishTranslation(box.querySelector('.ayah-translation')?.innerText);})();
+}
+
+function buildStageSequence(stageEl){
+  const items=[];
+  stageEl.querySelectorAll('.narrative, .dialogue, .ayah-box, .lesson-box').forEach(el=>{
+    if(el.classList.contains('narrative')){
+      items.push({type:'tts', text: el.innerText, audioId: el.dataset.audio});
+    } else if(el.classList.contains('dialogue')){
+      el.querySelectorAll('.line').forEach(line=> items.push({type:'tts', text: line.innerText, audioId: line.dataset.audio}));
+    } else if(el.classList.contains('ayah-box')){
+      items.push({type:'audio', surah:parseInt(el.dataset.surah), start:parseInt(el.dataset.ayahStart), end:parseInt(el.dataset.ayahEnd||el.dataset.ayahStart)});
+    } else if(el.classList.contains('lesson-box')){
+      const p = el.querySelector('p');
+      items.push({type:'tts', text: 'الدَّرْسُ الْمُسْتَفَادُ: ' + p.innerText, audioId: p.dataset.audio});
+    }
+  });
+  return items;
+}
+
+async function playFrom(n){
+  stopRequested=false;
+  playing=true;
+  document.getElementById('playBtn').textContent=(currentLang==='en'?'⏸ Stop':'⏸ إيقاف');
+  for(let stageNum=n; stageNum<=total; stageNum++){
+    if(stopRequested) break;
+    setCurrent(stageNum);
+    const seq = buildStageSequence(document.getElementById('stage-'+stageNum));
+    for(const item of seq){
+      if(stopRequested) break;
+      if(item.type==='tts') await speakText(item.text, item.audioId);
+      else { await playAyahRange(item.surah,item.start,item.end); if(currentLang==='en') await speakEnglishTranslation(item.translation); }
+    }
+  }
+  playing=false;
+  document.getElementById('playBtn').textContent=(currentLang==='en'?'🔊 Play full narration':'🔊 تشغيل السرد الكامل');
+}
+
+function stopPlayback(){
+  stopRequested=true;
+  playing=false;
+  speechSynthesis.cancel();
+  stopNarration();
+  audioEl.pause();
+  document.getElementById('playBtn').textContent=(currentLang==='en'?'🔊 Play full narration':'🔊 تشغيل السرد الكامل');
+}
+
+function toggleSpeak(){
+  if(playing){ stopPlayback(); }
+  else { playFrom(current); }
+}
+
+setCurrent(1);
+function applyStoryLang(lang){
+  currentLang=lang;
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==='en'?'ltr':'rtl';
+  try{localStorage.setItem('lang',lang);}catch(e){}
+  if(!window.arabicPageTitle) window.arabicPageTitle=document.title;
+  document.querySelectorAll('.stage-badge').forEach(el=>{
+    if(!el.dataset.arCache) el.dataset.arCache=el.innerHTML;
+    el.textContent=lang==='en'?el.dataset.arCache.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(' / ',' / '):el.dataset.arCache;
+  });
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    if(!el.dataset.arCache) el.dataset.arCache=el.innerHTML;
+    el.innerHTML=lang==='en'?el.getAttribute('data-en'):el.dataset.arCache;
+  });
+  const pageHeading=document.querySelector('.hero h1');
+  document.title=lang==='en'&&pageHeading?pageHeading.innerText:window.arabicPageTitle;
+  const b=document.getElementById('langBtn'); if(b)b.textContent=lang==='en'?'العربية':'English';
+  const badge=document.getElementById('stageBadge');
+  if(badge && typeof current!=='undefined') badge.textContent=lang==='en'?`Stage ${current} of ${total}`:'المرحلة '+toArabicNum(current)+' من '+toArabicNum(total);
+}
+function toggleLang(){applyStoryLang(currentLang==='ar'?'en':'ar');}
+function speakEnglishTranslation(text){ return new Promise(resolve=>{ if(!text||!('speechSynthesis' in window)){resolve();return;} const u=new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=0.92; const v=speechSynthesis.getVoices().find(x=>x.lang&&x.lang.startsWith('en')); if(v)u.voice=v; u.onend=resolve;u.onerror=resolve;speechSynthesis.speak(u); }); }
+applyStoryLang(currentLang);
+
+/* يُبقي نهاية البطاقة (الدرس المستفاد والمصادر) فوق شريط التحكم دائمًا.
+   ارتفاع الشريط يتغيّر حسب عرض الشاشة لأن دوائر المراحل تلتفّ في سطرين
+   على الشاشات الضيقة، فلا تكفي قيمة ثابتة — تُقاس وقت التشغيل. */
+function syncBottomPadding(){
+  const bar = document.querySelector('.control-bar');
+  if(!bar) return;
+  document.body.style.paddingBottom = (bar.offsetHeight + 24) + 'px';
+}
+syncBottomPadding();
+window.addEventListener('resize', syncBottomPadding);
+window.addEventListener('orientationchange', syncBottomPadding);
+window.addEventListener('load', syncBottomPadding);
+/* خط Cairo يصل من الشبكة بعد تنفيذ السكربت، وعند وصوله يتغيّر ارتفاع
+   الشريط — فيلزم إعادة القياس، وإلا بقي الحشو على مقاس الخط الاحتياطي. */
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncBottomPadding);
+</script>
+
+</body>
+</html>
