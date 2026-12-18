@@ -371,7 +371,7 @@
       <div class="sources-row"><span class="source-chip" data-en="📖 The Biography of the Prophet and the Rightly Guided Caliphate - a separate application">📖 السيرة النبوية والخلافة الراشدة — تطبيق منفصل</span></div>
       <div class="redirect-box">
         <p data-en="To explore the full Prophet's biography and the Rightly Guided Caliphate in complete detail through an interactive timeline">لاستكشاف السيرة النبوية والخلافة الراشدة بالتفصيل الكامل عبر خط زمني تفاعلي</p>
-        <a id="timelineLink" href="https://anubisland.github.io/islamic-timeline/" target="_blank" rel="noopener" data-en="Islamic Timeline →">الخط الزمني الإسلامي ←</a>
+        <a id="timelineLink" href="https://timeline.elwazir.org/" target="_blank" rel="noopener" data-en="Islamic Timeline →">الخط الزمني الإسلامي ←</a>
       </div>
     </div>
   </div>
@@ -578,7 +578,7 @@ function applyStoryLang(lang){
   const b=document.getElementById('langBtn'); if(b)b.textContent=lang==='en'?'العربية':'English';
   const tl=document.getElementById('timelineLink');
   if(tl){
-    const base='https://anubisland.github.io/islamic-timeline/';
+    const base='https://timeline.elwazir.org/';
     tl.href = lang==='en' ? base+'?lang=en' : base;
   }
   const badge=document.getElementById('stageBadge');
