@@ -38,7 +38,7 @@ jobs:
 
       - name: Install cloudflared
         run: |
-          curl -fsSL -o /tmp/cloudflared.deb \
+          curl -fsSL --retry 5 --retry-all-errors --connect-timeout 20 --max-time 120 -o /tmp/cloudflared.deb \
             https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64.deb
           echo "a260a36f2ca67f64f71c8cdfda0e1c7a5c8bc32c6da0bb186f4a3e4481a11ac9  /tmp/cloudflared.deb" | sha256sum -c -
           sudo dpkg -i /tmp/cloudflared.deb
