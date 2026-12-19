@@ -1,0 +1,85 @@
+# Redeploys this app to https://<slug>.elwazir.org on every push to main.
+# Runs the repo's own scripts/deploy_elwazir.sh, so CI and a manual deploy
+# from a laptop ship exactly the same files.
+#
+# The SSH key can only write into /mnt/ZFS/elwazir-apps/www/<slug>/ on the
+# server (forced command ci-deploy-gate.py + rrsync -wo); it cannot read
+# files or run a shell. The Cloudflare Access service token only opens the
+# ssh.elwazir.org tunnel.
+name: Deploy to elwazir.org
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['*.md', 'docs/**', 'LICENSE']
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-elwazir
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        if: hashFiles('**/package.json') != ''
+        with:
+          node-version: 20
+
+      - name: Install cloudflared
+        run: |
+          curl -fsSL -o /tmp/cloudflared.deb \
+            https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64.deb
+          echo "a260a36f2ca67f64f71c8cdfda0e1c7a5c8bc32c6da0bb186f4a3e4481a11ac9  /tmp/cloudflared.deb" | sha256sum -c -
+          sudo dpkg -i /tmp/cloudflared.deb
+
+      - name: Configure SSH
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          [ -n "$DEPLOY_SSH_KEY" ] || { echo "::error::DEPLOY_SSH_KEY secret is empty"; exit 1; }
+          [ -n "$DEPLOY_KNOWN_HOSTS" ] || { echo "::error::DEPLOY_KNOWN_HOSTS secret is empty"; exit 1; }
+          install -d -m 700 ~/.ssh
+          (umask 077; printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key)
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          cat > ~/.ssh/config <<'EOF'
+          Host ssh.elwazir.org
+            User admin
+            IdentityFile ~/.ssh/deploy_key
+            IdentitiesOnly yes
+            BatchMode yes
+            StrictHostKeyChecking yes
+            ProxyCommand cloudflared access ssh --hostname %h
+          EOF
+          chmod 600 ~/.ssh/config
+
+      - name: Deploy
+        env:
+          TUNNEL_SERVICE_TOKEN_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          TUNNEL_SERVICE_TOKEN_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: |
+          [ -n "$TUNNEL_SERVICE_TOKEN_ID" ] && [ -n "$TUNNEL_SERVICE_TOKEN_SECRET" ] \
+            || { echo "::error::Cloudflare Access service token secrets are empty"; exit 1; }
+          bash scripts/deploy_elwazir.sh
+
+      - name: Check the live site
+        run: |
+          SLUG=$(grep -m1 -oE '^SLUG="?[a-z0-9-]+' scripts/deploy_elwazir.sh | sed -E 's/^SLUG="?//')
+          [ -n "$SLUG" ] || { echo "::error::could not read SLUG from scripts/deploy_elwazir.sh"; exit 1; }
+          curl -fsS --retry 3 --retry-delay 5 -o /dev/null "https://$SLUG.elwazir.org/"
+          echo "https://$SLUG.elwazir.org/ is live"
+
+      - name: Remove deploy key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key ~/.ssh/config ~/.ssh/known_hosts
